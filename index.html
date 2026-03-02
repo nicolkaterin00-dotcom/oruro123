@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> ORURO </title>
+ <style>
+body{
+    margin:0;
+    background-color:darkred;
+    text-align:center;
+}
+.encabezado{
+    background-color:red;
+    padding:15px;
+    position:relative;
+    color:white;
+    font-family:Georgia;
+}
+.escudo-izq {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 100px;
+}
+.escudo-der {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 100px;
+}
+/* BOTONES VISUALES */
+.menu{
+    background-color:white;
+    padding:15px;
+}
+.menu a{
+    text-decoration:none;
+}
+
+.boton{
+    display:inline-block;
+    background-color:red;
+    color:white;
+    padding:10px 25px;
+    margin:10px;
+    border-radius:8px;
+    font-weight:bold;
+    font-family:Georgia;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:gold;
+    color:black;
+}
+.seccion{
+    padding:60px;
+    color:white;
+}
+.historia-texto{
+	background-color:white;
+	color:black;
+	padding:20px;
+	border-radius:10px;
+	text-aling:justify;
+}
+</style>
+
+</head>
+
+<body>
+<div class="encabezado">
+    <img src="escudo.png" class="escudo-izq">
+    <img src="descarga.png" class="escudo-der">
+   <h1 style="color:white;text-align:center;font-size:85px;"> ORURO </h1>
+</div>
+<!-- MENÚ -->
+<div class="menu">
+    <a href="#inicio"><div class="boton">INICIO</div></a>
+    <a href="#historia"><div class="boton">HISTORIA</div></a>
+    <a href="#imágenes"><div class="boton">IMÁGENES</div></a>
+    <a href="#mapa"><div class="boton">MAPA</div></a>
+    <div class="boton">CONTÁCTANOS</div>
+</div>
+
+<!-- SECCIÓN INICIO -->
+<div id="inicio" class="seccion">
+    <h2 style=color:white>Inicio</h2>
+    <p style=color:white>El poder de tus brazos Oruro</p>
+    <img src="oruro.jpg" width="800">
+</div>
+
+<!-- SECCIÓN HISTORIA -->
+<div id="historia" class="seccion">
+    <h2 style=color:white;>Historia</h2>
+    <p class="historia-texto" style="font-size:20px;">La ciudad de Oruro, fundada el 1 de noviembre de 1606 por Manuel de Castro y Padilla como Villa San Felipe de Austria, es una histórica ciudad minera de Bolivia.
+ Conocida por su riqueza en plata y estaño, fue creada como departamento el 5 de septiembre de 1826.
+ Es famosa por su Carnaval, declarado patrimonio oral e intangible de la humanidad Independencia y Creación del Departamento: Tras la independencia, el departamento de Oruro fue creado por Decreto Supremo el 5 de septiembre de 1826 por el Mariscal Antonio José de Sucre.</p>
+</div>
+
+<!-- SECCIÓN IMAGENES -->
+<div id="imágenes" class="seccion">
+    <h2>video de oruro</h2>
+
+    <video width="800" controls>
+	<source src="ANIVERSARIO ORURO ¡𝟭𝟬 𝗱𝗲 𝗳𝗲𝗯𝗿𝗲𝗿𝗼!.mp4" type="video/mp4">
+
+</div>
+
+<!-- SECCIÓN MAPA -->
+<div id="mapa" class="seccion">
+	<h2>Mapa de Oruro</h2>
+	<h2>Ubicacion de Parque Nacional Sajama</h2>
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3792.204756652675!2d-68.88590822572331!3d-18.108333282907118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9159f70b87dcb7bb%3A0xbbf578dcb7e424d5!2sParque%20Nacional%20Sajama!5e0!3m2!1ses!2sbo!4v1772215560076!5m2!1ses!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+	</div>
+</body>
+</html>
